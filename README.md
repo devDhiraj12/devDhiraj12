@@ -16,7 +16,7 @@ $ whoami
   Name      : Dhiraj Dagabaj
   Role      : DevOps & Cloud Infrastructure Engineer
   Location  : Pune, Maharashtra 🇮🇳
-  Company   : xFusionCorp Industries
+  Company   : QuickInfra Cloud Solutions
   Project   : QuickInfra — quickinfra.cloud
   Focus     : Building scalable infra, one IaC block at a time
 ───────────────────────────────────────────────────
